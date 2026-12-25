@@ -1,0 +1,41 @@
+# 运行期与本机私密配置
+.env
+.env.local
+*.env.local
+venv/
+.venv/
+env/
+
+# 依赖与构建产物
+node_modules/
+target/
+dist/
+build/
+coverage/
+*.egg-info/
+__pycache__/
+*.py[cod]
+*.so
+
+# 缓存与类型检查
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# 运行期数据与日志（演练批次、状态库、日志一律不入库）
+data/
+logs/
+out/
+*.log
+*.tmp
+*.temp
+*.db
+*.sqlite3
+state.db
+.benchmarks/
+
+# 编排层元数据（属 round 目录，不属项目）
+score.json
+
+# 说明：qrcode.jpg 是项目 README 的关注区块素材，必须入库，故不排除。

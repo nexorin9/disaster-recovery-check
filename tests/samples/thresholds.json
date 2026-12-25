@@ -1,0 +1,8 @@
+{
+  "source": "院内演练方案 2026 年一季度 §2（运行时输入，非仓库常量）",
+  "batch_no": "SAMPLE-BATCH",
+  "business_cutoff_at": "2026-03-18 09:53:00",
+  "probe_timeout_s": 30,
+  "probe_retry": 3,
+  "global_defaults": {}
+}

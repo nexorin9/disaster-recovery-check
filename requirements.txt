@@ -1,0 +1,11 @@
+# 灾备切换核查 · 运行期依赖
+# Python >= 3.10
+PySide6>=6.6
+httpx>=0.27
+openpyxl>=3.1
+pypdf>=4.2
+psycopg[binary]>=3.1
+PyMySQL>=1.1
+sqlparse>=0.5
+pytest>=8.0
+pytest-qt>=4.4

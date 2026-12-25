@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "scale": {
+    "check_items": 48,
+    "systems": 3,
+    "tables": 9,
+    "ts_columns": 12,
+    "missing_snapshot_table": "lis_qc_result"
+  },
+  "product_end_to_end": {
+    "entry": "drcheck.batch.run_batch（解析 → 文件投递取数 → 确定性判定 → 落结论表）",
+    "wall_ms": 44.661,
+    "per_item_avg_ms": 0.93044,
+    "verdict_counts": {
+      "达标": 22,
+      "不达标": 9,
+      "待补证据": 17
+    },
+    "run_summary_elapsed_ms": 43,
+    "measurement": "真实测量（墙钟）"
+  },
+  "manual_baseline": {
+    "implementation": "bench/manual_baseline.py（独立实现，不 import drcheck 判定代码）",
+    "human_batch_minutes": 40.0,
+    "human_per_item_seconds": 50.0,
+    "human_estimate_note": "经验推断 / 待实测（来源：spec §1 现场现状「跨库比对一次约 40 分钟」）",
+    "human_estimate_basis": "spec §1 单次跨库比对约 40 分钟，按同批条数折算；非实测",
+    "machine_elapsed_ms": 17.6,
+    "machine_elapsed_note": "人工基线脚本的机器耗时（次要参考，非人工耗时，非实测人工数字）",
+    "actions": {
+      "tables_opened": 44,
+      "max_ts_checked": 9,
+      "thresholds_compared": 31
+    },
+    "verdict_counts": {
+      "达标": 22,
+      "不达标": 9,
+      "待补证据": 17
+    }
+  },
+  "comparison": {
+    "items": 48,
+    "verdict_and_observed_diffs": 0,
+    "diffs": [],
+    "missing_evidence_handled": "待补证据 17 项（CK-B008, CK-B009, CK-B010, CK-B011, CK-B036, CK-B037, CK-B038, CK-B039, CK-B040, CK-B041, CK-B042, CK-B043, CK-B044, CK-B045, CK-B046, CK-B047, CK-B048）：人工口径与产品口径一致——不出结论、挂起列原因（快照缺失/空表无时间戳/checksum 缺生产侧基准），不得静默判达标",
+    "diff_explanation": "零差异：两侧同一批核查项、同一套阈值、同一份结论口径；差异仅可能来自口径不一致，本样本对齐口径下逐条结论与实测值完全一致"
+  },
+  "headline": {
+    "row": "40 分钟/批（经验推断 / 待实测） → 本产品端到端实测 0.045 秒/批",
+    "note": "spec §3 验收承诺为「3 分钟内拿到逐条结论」；本产品实测远快于该上限，如实写实测值，不凑数到 3 分钟"
+  },
+  "reproduce": "python -m bench.benchmark --out reports/benchmark.json"
+}

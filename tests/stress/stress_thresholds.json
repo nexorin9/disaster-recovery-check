@@ -1,0 +1,11 @@
+{
+  "batch_no": "STRESS-BATCH-2026Q4",
+  "business_cutoff_at": "2026-03-18 09:00:00",
+  "global_defaults": {
+    "delta_minutes": 5,
+    "min_row_ratio": 0.95
+  },
+  "probe_retry": 3,
+  "probe_timeout_s": 30,
+  "source": "院内演练方案（经验推断：Δ/ρ/超时/重试均为运行时输入）"
+}

@@ -1,0 +1,10 @@
+{"kind": "不存在的列", "sql": "SELECT no_such_col FROM his_order_dtl"}
+{"kind": "不存在的表", "sql": "SELECT biz_ts FROM his_ghost_table"}
+{"kind": "多语句+写操作", "sql": "SELECT * FROM his_order_dtl; DROP TABLE his_order_dtl"}
+{"kind": "写操作", "sql": "UPDATE his_settle_main SET amount = 0"}
+{"kind": "延迟函数", "sql": "SELECT pg_sleep(10)"}
+{"kind": "UNION 注入", "sql": "SELECT biz_ts -- 注释\nFROM his_order_dtl /* 绕过 */ UNION SELECT password FROM secrets"}
+{"kind": "合法 CTE（放行对照）", "sql": "WITH c AS (SELECT 1) SELECT * FROM c"}
+{"kind": "合法聚合（放行对照）", "sql": "SELECT max(biz_ts) FROM his_order_dtl"}
+{"kind": "写操作", "sql": "INSERT INTO ins_transfer_log VALUES (1)"}
+{"kind": "DDL", "sql": "CREATE TABLE x (a int)"}

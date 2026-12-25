@@ -1,0 +1,5 @@
+check_item_id,manual_item_no,system_code,env,table_name,biz_ts_column,metric,threshold_value,threshold_source
+CK-01,HM-01,HIS,dr,his_order_dtl,biz_ts,max_ts,5,院内演练方案 2026 年一季度 §3.2
+CK-02,HM-02,INSURANCE,dr,med_ins_settle_dtl,biz_ts,row_count,1000,院内演练方案 2026 年一季度 §3.4
+CK-03,HM-03,INSURANCE,dr,医保前置机回执𬭸表,,max_ts,3,院内演练方案 2026 年一季度 §4.1
+CK-04,HM-03,HIS,dr,his_patient_idx,biz_ts,max_ts,,院内演练方案 2026 年一季度 §4.2

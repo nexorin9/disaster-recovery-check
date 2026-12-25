@@ -1,0 +1,40 @@
+{
+  "check_items": 210,
+  "checklist_encoding": "gb18030",
+  "file_sha256": {
+    "README.md": "1c8a9a3c859b3843e569879fce85565d90e40a66acd9d968303d750c998abd96",
+    "generate-summary.json": "bf2c1a00b989ef0b8e374c5a2eb5f701507e9b3e8a5ee822f2960e0d21d361f6",
+    "generate.py": "e5793c031d8e4c70e977ee7cd6b2b8f8d07ba37d628e15ed544d69ec3e9e48a2",
+    "snapshots\\his_his_order_dtl.csv": "a25ca44ca03c42823088ef3de5fa4c180c3a4c562797e51ad2737723fe51b15b",
+    "snapshots\\his_his_patient_idx.csv": "2ed080505d85572910bdaa6222a1e1cf2990883ad153e895b269b2d7b8a31ebc",
+    "snapshots\\his_his_settle_main.csv": "bcee8aeba7bbe34cd15c8cdd8799be333cd41134517e89a7fd34c0b3fa333487",
+    "snapshots\\insurance_ins_transfer_log.csv": "bc02216259009926453e4c3d610d48111b32ae13cbfc7981cb27e8fd2dea3fe6",
+    "snapshots\\insurance_med_ins_front_receipt.csv": "475861734e3c012c45fd3d3008ae997684f2f234b60b4c22c64e636cc7a8902e",
+    "snapshots\\insurance_med_ins_settle_dtl.csv": "d52d772e8d6f5782526908a64a6e85c8aea56c5e25bb4e33f5452467abb56ed6",
+    "snapshots\\lis_lis_report_main.csv": "98d385050338062a59443546b4a3ff62f179fb40885bab5d8f8be7ce9daedbee",
+    "snapshots\\lis_lis_specimen_idx.csv": "75cfc7063aac358c06e741c1e213a2ca0cd0e3eb11dc6ac21bf327931802dd56",
+    "stress_checklist.csv": "4c4b42c492c64b56268cb069bda2c785cd23fcef04e47a1a78f41b14083f046b",
+    "stress_hallucination_sql.jsonl": "2af77dcb2ec80dd9ca5ed11b5a5d1ad8b2ff5fbcd3632adb56f06ce7e1efa715",
+    "stress_manual.xlsx": "88d488bec4f2fb389bcb70b35be97c72a398664c059c2b9e46514c6daafa1983",
+    "stress_manual_v2.xlsx": "4d0a25f64f8eaf1357c9b1c28275703e93535de259f270561c9ac0eab4217c9d",
+    "stress_thresholds.json": "2a29f78d0fd6638f2c8589650f2428187125e343967a6a27f8e0f1f698160165",
+    "stress_thresholds_v2.json": "fed36939e4cbc4184bdfcbc9a940ebc3458777b65fbbcdbe1cdb7b50e59ae3aa",
+    "test_stress_data.py": "c7bfba2bfb812977ef12428990654cb781f30faf2a2bc5f208b4518d23c87548"
+  },
+  "hallucination_sql": "stress_hallucination_sql.jsonl",
+  "seed": 20261124,
+  "snapshot_rows": {
+    "HIS.his_order_dtl": 62,
+    "HIS.his_patient_idx": 152,
+    "HIS.his_settle_main": 0,
+    "INSURANCE.ins_transfer_log": 152,
+    "INSURANCE.med_ins_front_receipt": 115,
+    "INSURANCE.med_ins_settle_dtl": 116,
+    "LIS.lis_report_main": 119,
+    "LIS.lis_specimen_idx": 128
+  },
+  "systems": 3,
+  "tables": 9,
+  "thresholds": "stress_thresholds.json",
+  "ts_columns": 12
+}
